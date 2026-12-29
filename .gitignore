@@ -1,0 +1,17 @@
+# Проекты агентов остаются на машине разработчика.
+/harnesses/*
+!/harnesses/.gitkeep
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Служебные файлы macOS и Python
+.DS_Store
+__pycache__/
+.venv/

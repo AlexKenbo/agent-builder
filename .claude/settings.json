@@ -1,0 +1,8 @@
+{
+  "claudeMdExcludes": [
+    "**/harnesses/**/CLAUDE.md",
+    "**/harnesses/**/CLAUDE.local.md",
+    "**/harnesses/**/AGENTS.md",
+    "**/harnesses/**/.claude/rules/**/*.md"
+  ]
+}
