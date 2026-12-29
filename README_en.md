@@ -1,6 +1,6 @@
 # AI Agent Builder
 
-[Русский](README.md)
+[Русский](README.md) · [Terms of use](#terms-of-use)
 
 **Build an AI agent you can trust with your work.**
 
@@ -109,3 +109,13 @@ Each agent has its own folder under `harnesses/`. You can return to it in a late
 ## Sources and methodology
 
 I drew on [research into how experts solve problems](https://www.cmu.edu/teaching/resources/Research/cognitive/Chi1981.pdf) and my own experience building AI agents. I studied how [Meta](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/) and [Spotify](https://engineering.atspotify.com/2026/6/encoding-your-domain-expert-the-context-layer-behind-spotifys-data-assistant) pass specialist knowledge on to agents and how [Anthropic](https://claude.dev/blog/unhobbling-agent-harnesses/) designs agent harnesses, the instructions, tools, and checks that guide an agent’s work. In [a worked example about a business analyst](subject/expertise.md#intent), I show how to [identify the capability an agent needs](subject/expertise.md#units) and decide what counts as a good result. Both sections of the example are in Russian.
+
+## Terms of use
+
+**Individuals can use the builder for free.** You can independently create an assistant for your work, regardless of your employer’s size, or build agents for paying clients.
+
+Companies need **a paid license** to deploy the builder itself only if they have **70 or more employees** or **at least US$10 million in annual revenue**.
+
+**Agents, skills and agent outputs** can be freely used, modified and sold by anyone, including large companies.
+
+[Read the full Agent Builder Community License 1.0](LICENSE.md#english)
